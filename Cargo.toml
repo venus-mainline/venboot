@@ -1,0 +1,8 @@
+[workspace]
+members = ["libvenboot", "venbootctl"]
+resolver = "3"
+
+[profile.release]
+strip = true
+lto = true
+panic = "abort"
